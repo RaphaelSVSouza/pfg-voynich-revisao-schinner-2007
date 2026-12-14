@@ -1,0 +1,2 @@
+# Preservar os bytes das fontes baixadas, inclusive em Windows.
+/data/external/** -text

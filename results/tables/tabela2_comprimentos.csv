@@ -1,0 +1,7 @@
+secao,descricao,linguagem_currier,caracteres,walk_length_obtido,walk_length_schinner,diferenca_passos,diferenca_caracteres
+all,EVA inteira (1r–116v),A+B,190886,954431,954456,-25,-5.0
+herbal,Herbal (1r–66v),A,54578,272891,272896,-5,-1.0
+astrological,Astrológica (67r–73v),?,14940,74701,74721,-20,-4.0
+biological,Biológica (75r–84v),B,34419,172096,172096,0,0.0
+pharmaceutical,Farmacêutica (87r–102v),A,19835,99176,99176,0,0.0
+recipes,Receitas (103r–116v),B,56507,282536,282536,0,0.0

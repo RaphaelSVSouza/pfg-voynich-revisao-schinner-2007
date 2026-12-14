@@ -1,0 +1,22 @@
+id: voynich_schinner_eva_16e6
+title: Manuscrito Voynich, transcrição EVA por voto majoritário
+creator: Jorge Stolfi e colaboradores da transcrição interlinear
+language: null
+genre: transcrição de manuscrito
+transliteration: EVA básica
+format: EVMT
+version: 1.6e6, voto majoritário
+paper_reference: Schinner (2007), Tabela 1, nota 1
+source_url: https://www.ic.unicamp.br/~stolfi/EXPORT/00-EXPORT/Notes/074/Notes/645/only-m.evt.gz
+source_description_url: https://www.ic.unicamp.br/~stolfi/EXPORT/00-EXPORT/98-12-28-interln16e6/
+retrieved_at: "2026-10-05"
+local_path: data/external/voynich/only-m.evt.gz
+compression: gzip
+text_encoding: ascii
+snapshot:
+  local_path: data/external/voynich/only-m.evt
+  source_format: eva
+  transformation: scripts/preparar_fontes.py (gunzip); descompactação sem alteração dos bytes do texto
+license: null
+rights_note: A fonte solicita crédito aos colaboradores; consultar a página da edição 1.6e6.
+verification: Edição e variante correspondem à descrição do artigo (Tabela 1, nota 1).

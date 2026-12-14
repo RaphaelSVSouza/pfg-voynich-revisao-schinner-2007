@@ -1,0 +1,9 @@
+corpus,descricao,tokens,tipos,P0,P0_embaralhado,P1,P10,a_obtido,a_schinner,b_obtido,b_schinner,q_obtido,q_schinner,r2_eq12
+eva,EVA histórica,38533,7766,0.0467,0.022,0.0424,0.0178,2.851,3.5618,0.1511,0.1534,0.9839,0.9885,0.9979
+eva_folios_embaralhados,eva_folios_embaralhados,38533,7766,0.0467,,0.0424,0.0178,2.5596,,0.1517,,0.9821,,0.9979
+vulgate,Vulgata,25455,5684,0.0011,0.0095,0.0157,0.0137,,,,,,,
+luther,Lutero,34848,3518,0.0022,,0.0105,0.0149,,,,,,,
+alice,Alice,26309,2740,0.0033,,0.0128,0.0117,,,,,,,
+chinese,Chinês (pinyin),33430,2236,0.0054,,0.0128,0.0161,,,,,,,
+idra_rabba,Idra Rabba (aramaico),15660,4031,0.0148,,0.0236,0.0126,,,,,,,
+v101_native,v101 nativa,40621,9832,0.0279,,0.0269,0.0135,6.1805,,0.1074,,0.9956,,0.9946

@@ -1,0 +1,65 @@
+corpus,descricao,variante,descricao_variante,bits_alvo_por_bloco,n_blocos,bits_medios_por_bloco,walk_length,modo_tabela,l_min,l_max,N_tabelas,alpha_mediana,alpha_p025,alpha_p975,delta_vs_original
+eva,EVA histórica,original,Ordem original,,1,954430,954431,uniform,2000,95443,60,0.8042,0.7137,0.8976,0.0
+eva,EVA histórica,original,Ordem original,,1,954430,954431,uniform,10000,95443,60,0.7864,0.6411,0.8892,0.0
+eva,EVA histórica,unidades_naturais,Folios embaralhados,,227,4205,954431,uniform,2000,95443,60,0.584,0.5115,0.6716,-0.2202
+eva,EVA histórica,unidades_naturais,Folios embaralhados,,227,4205,954431,uniform,10000,95443,60,0.5051,0.3465,0.6311,-0.2812
+eva,EVA histórica,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,227,4205,954431,uniform,2000,95443,60,0.5482,0.4416,0.6366,-0.256
+eva,EVA histórica,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,227,4205,954431,uniform,10000,95443,60,0.4972,0.3102,0.6522,-0.2892
+eva,EVA histórica,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,71,13443,954431,uniform,2000,95443,60,0.6349,0.5317,0.7365,-0.1693
+eva,EVA histórica,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,71,13443,954431,uniform,10000,95443,60,0.5518,0.3486,0.6816,-0.2345
+v101_eva,v101 (STA → EVA),original,Ordem original,,1,969840,969841,uniform,2000,96984,60,0.8013,0.7145,0.899,0.0
+v101_eva,v101 (STA → EVA),original,Ordem original,,1,969840,969841,uniform,10000,96984,60,0.7843,0.635,0.891,0.0
+v101_eva,v101 (STA → EVA),unidades_naturais,Folios embaralhados,,226,4291,969841,uniform,2000,96984,60,0.5972,0.4947,0.6848,-0.2041
+v101_eva,v101 (STA → EVA),unidades_naturais,Folios embaralhados,,226,4291,969841,uniform,10000,96984,60,0.5324,0.3775,0.672,-0.2519
+v101_eva,v101 (STA → EVA),blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,231,4198,969841,uniform,2000,96984,60,0.5443,0.4371,0.6297,-0.257
+v101_eva,v101 (STA → EVA),blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,231,4198,969841,uniform,10000,96984,60,0.4741,0.3004,0.6293,-0.3102
+v101_eva,v101 (STA → EVA),blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,72,13470,969841,uniform,2000,96984,60,0.6458,0.5288,0.7389,-0.1555
+v101_eva,v101 (STA → EVA),blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,72,13470,969841,uniform,10000,96984,60,0.5418,0.3387,0.6854,-0.2425
+v101_native,v101 nativa,original,Ordem original,,1,793160,793161,uniform,2000,79316,60,0.7817,0.6871,0.8607,0.0
+v101_native,v101 nativa,original,Ordem original,,1,793160,793161,uniform,10000,79316,60,0.7587,0.6309,0.8524,0.0
+v101_native,v101 nativa,unidades_naturais,Folios embaralhados,,226,3510,793161,uniform,2000,79316,60,0.568,0.4946,0.6832,-0.2137
+v101_native,v101 nativa,unidades_naturais,Folios embaralhados,,226,3510,793161,uniform,10000,79316,60,0.4981,0.3274,0.6613,-0.2606
+v101_native,v101 nativa,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,189,4197,793161,uniform,2000,79316,60,0.5379,0.439,0.6419,-0.2438
+v101_native,v101 nativa,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,189,4197,793161,uniform,10000,79316,60,0.4891,0.3496,0.6362,-0.2695
+v101_native,v101 nativa,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,59,13443,793161,uniform,2000,79316,60,0.6304,0.5266,0.7305,-0.1513
+v101_native,v101 nativa,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,59,13443,793161,uniform,10000,79316,60,0.533,0.3395,0.6801,-0.2257
+vulgate,Vulgata,original,Ordem original,,1,674490,674491,uniform,2000,67449,60,0.6532,0.5354,0.7829,0.0
+vulgate,Vulgata,original,Ordem original,,1,674490,674491,uniform,10000,67449,60,0.6508,0.3857,0.8091,0.0
+vulgate,Vulgata,unidades_naturais,Capitulos embaralhados,,50,13490,674491,uniform,2000,67449,60,0.5767,0.4895,0.6694,-0.0766
+vulgate,Vulgata,unidades_naturais,Capitulos embaralhados,,50,13490,674491,uniform,10000,67449,60,0.5257,0.3199,0.6526,-0.1251
+vulgate,Vulgata,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,161,4189,674491,uniform,2000,67449,60,0.5082,0.3972,0.6149,-0.1451
+vulgate,Vulgata,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,161,4189,674491,uniform,10000,67449,60,0.4635,0.2854,0.6637,-0.1873
+vulgate,Vulgata,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,50,13490,674491,uniform,2000,67449,60,0.5771,0.4867,0.6605,-0.0761
+vulgate,Vulgata,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,50,13490,674491,uniform,10000,67449,60,0.5248,0.296,0.6448,-0.126
+luther,Lutero,original,Ordem original,,1,783130,783131,uniform,2000,78313,60,0.6446,0.5354,0.7379,0.0
+luther,Lutero,original,Ordem original,,1,783130,783131,uniform,10000,78313,60,0.6181,0.4371,0.7703,0.0
+luther,Lutero,unidades_naturais,Capitulos embaralhados,,53,14776,783131,uniform,2000,78313,60,0.5838,0.491,0.6815,-0.0608
+luther,Lutero,unidades_naturais,Capitulos embaralhados,,53,14776,783131,uniform,10000,78313,60,0.5278,0.354,0.6433,-0.0903
+luther,Lutero,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,186,4210,783131,uniform,2000,78313,60,0.4973,0.4416,0.5972,-0.1473
+luther,Lutero,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,186,4210,783131,uniform,10000,78313,60,0.4678,0.331,0.5913,-0.1503
+luther,Lutero,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,58,13502,783131,uniform,2000,78313,60,0.5703,0.4608,0.6879,-0.0743
+luther,Lutero,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,58,13502,783131,uniform,10000,78313,60,0.5013,0.3378,0.6747,-0.1168
+alice,Alice,original,Ordem original,,1,536670,536671,uniform,2000,53667,60,0.5983,0.4811,0.7178,0.0
+alice,Alice,original,Ordem original,,1,536670,536671,uniform,10000,53667,60,0.5947,0.4096,0.7472,0.0
+alice,Alice,unidades_naturais,Blocos 500tok embaralhados,,53,10126,536671,uniform,2000,53667,60,0.5486,0.447,0.647,-0.0497
+alice,Alice,unidades_naturais,Blocos 500tok embaralhados,,53,10126,536671,uniform,10000,53667,60,0.4981,0.344,0.7091,-0.0965
+alice,Alice,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,128,4193,536671,uniform,2000,53667,60,0.5255,0.3899,0.6286,-0.0728
+alice,Alice,blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,128,4193,536671,uniform,10000,53667,60,0.4875,0.2716,0.6714,-0.1072
+alice,Alice,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,40,13417,536671,uniform,2000,53667,60,0.5416,0.4124,0.6434,-0.0567
+alice,Alice,blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,40,13417,536671,uniform,10000,53667,60,0.4804,0.3025,0.6621,-0.1143
+chinese,Chinês (pinyin),original,Ordem original,,1,619955,619956,uniform,2000,61995,60,0.6531,0.5254,0.7346,0.0
+chinese,Chinês (pinyin),original,Ordem original,,1,619955,619956,uniform,10000,61995,60,0.6262,0.3975,0.7485,0.0
+chinese,Chinês (pinyin),unidades_naturais,Capitulos embaralhados,,50,12399,619956,uniform,2000,61995,60,0.5912,0.4624,0.6756,-0.0619
+chinese,Chinês (pinyin),unidades_naturais,Capitulos embaralhados,,50,12399,619956,uniform,10000,61995,60,0.5176,0.2874,0.6625,-0.1086
+chinese,Chinês (pinyin),blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,148,4189,619956,uniform,2000,61995,60,0.5292,0.4222,0.6217,-0.1239
+chinese,Chinês (pinyin),blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,148,4189,619956,uniform,10000,61995,60,0.4936,0.3006,0.6471,-0.1326
+chinese,Chinês (pinyin),blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,46,13477,619956,uniform,2000,61995,60,0.58,0.4738,0.6571,-0.0731
+chinese,Chinês (pinyin),blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,46,13477,619956,uniform,10000,61995,60,0.5151,0.3316,0.6487,-0.1111
+idra_rabba,Idra Rabba (aramaico),original,Ordem original,,1,342165,342166,uniform,2000,34216,60,0.6104,0.4281,0.725,0.0
+idra_rabba,Idra Rabba (aramaico),original,Ordem original,,1,342165,342166,uniform,10000,34216,60,0.5818,0.3037,0.764,0.0
+idra_rabba,Idra Rabba (aramaico),unidades_naturais,Blocos 500tok embaralhados,,32,10693,342166,uniform,2000,34216,60,0.5402,0.404,0.658,-0.0702
+idra_rabba,Idra Rabba (aramaico),unidades_naturais,Blocos 500tok embaralhados,,32,10693,342166,uniform,10000,34216,60,0.4757,0.2439,0.6705,-0.1061
+idra_rabba,Idra Rabba (aramaico),blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,82,4173,342166,uniform,2000,34216,60,0.5213,0.3669,0.6115,-0.0891
+idra_rabba,Idra Rabba (aramaico),blocos_4200_bits,Blocos de ~4200 bits embaralhados,4200.0,82,4173,342166,uniform,10000,34216,60,0.4883,0.2409,0.6455,-0.0935
+idra_rabba,Idra Rabba (aramaico),blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,26,13160,342166,uniform,2000,34216,60,0.5618,0.4223,0.6745,-0.0487
+idra_rabba,Idra Rabba (aramaico),blocos_13500_bits,Blocos de ~13500 bits embaralhados,13500.0,26,13160,342166,uniform,10000,34216,60,0.4988,0.3088,0.698,-0.083

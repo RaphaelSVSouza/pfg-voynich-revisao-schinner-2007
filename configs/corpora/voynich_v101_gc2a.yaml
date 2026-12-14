@@ -1,0 +1,17 @@
+id: voynich_v101_gc2a
+title: Manuscrito Voynich, transliteração v101 de Glen Claston
+creator: Glen Claston; versão IVTFF publicada por René Zandbergen
+language: null
+genre: transliteração de manuscrito
+transliteration: v101
+format: IVTFF 2.0
+version: GC 2a, arquivo modificado em 2025-06-25
+paper_reference: null
+source_url: https://www.voynich.nu/data/GC2a-n.txt
+source_description_url: https://www.voynich.nu/transcr.html
+retrieved_at: "2026-10-05"
+local_path: data/external/voynich/GC2a-n.txt
+compression: none
+text_encoding: ascii
+license: null
+verification: Conferido com o arquivo original hospedado em voynich.nu; não é a edição EVA 1.6e6 usada por Schinner.

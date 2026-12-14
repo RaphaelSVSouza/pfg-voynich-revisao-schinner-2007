@@ -1,0 +1,4 @@
+corpus,descricao,tokens,tipos,simbolos,walk_length,alpha_med,alpha_p025,alpha_p975,delta_med_vs_idra,delta_p025_vs_idra,delta_p975_vs_idra,frac_maior_que_idra,P0,P0_embaralhado,P1,P0_sobre_P1,P10
+eva_recipes,EVA — Receitas (103r–116v),10764,3031,56507,282536,0.7748,0.6126,0.8763,0.16,-0.0264,0.3476,0.957,0.049,0.0316,0.0451,1.0874,0.0209
+v101_native_recipes,v101 nativa — Receitas (103r–116v),11811,3567,46266,231331,0.7517,0.5801,0.8766,0.1417,-0.0638,0.3414,0.915,0.0291,0.0155,0.0272,1.0705,0.0143
+idra_rabba,Idra Rabba (aramaico),15660,4031,68433,342166,0.61,0.4554,0.7334,0.0,0.0,0.0,,0.0148,0.0045,0.0236,0.6283,0.0126

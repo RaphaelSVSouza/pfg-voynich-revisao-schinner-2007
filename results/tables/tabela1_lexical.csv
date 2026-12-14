@@ -1,0 +1,9 @@
+corpus,descricao,tokens_schinner,tipos_schinner,tokens_literal,tipos_literal,simbolos_literal,delta_tokens_literal,tokens_calibrado,tipos_calibrado,simbolos_calibrado,walk_length_calibrado,delta_tokens_calibrado
+eva,EVA histórica,36000.0,7000.0,36215,6979,180437,215.0,38533,7766,190886,954431,2533.0
+vulgate,Vulgata,25000.0,6000.0,30610,6380,162000,5610.0,25455,5684,134898,674491,455.0
+luther,Lutero,35000.0,4000.0,34848,3518,156626,-152.0,34848,3518,156626,783131,-152.0
+alice,Alice,26000.0,3000.0,26309,2740,107334,309.0,26309,2740,107334,536671,309.0
+chinese,Chinês (pinyin),34000.0,2000.0,44865,360,123991,10865.0,33430,2236,123991,619956,-570.0
+idra_rabba,Idra Rabba (aramaico),,,15660,4031,68433,,15660,4031,68433,342166,
+v101_eva,v101 (STA → EVA),,,40587,7750,193968,,40587,7750,193968,969841,
+v101_native,v101 nativa,,,40621,9832,158632,,40621,9832,158632,793161,

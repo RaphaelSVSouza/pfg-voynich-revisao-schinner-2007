@@ -1,0 +1,35 @@
+# Python e ambiente
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Configuração local
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Fontes textuais: NUNCA versionar (veja o README para obtê-las).
+/data/**
+!/data/**/
+!/data/**/.gitkeep
+
+# Saídas dos notebooks; só as versões finais em results/figures e results/tables são versionadas.
+/results/*
+!/results/figures/
+!/results/tables/
+
+# Texto da monografia não faz parte deste repositório.
+*.tex
+*.bib
+*.pdf

@@ -1,0 +1,6 @@
+condicao,descricao,ocorrencias,alpha_obtido,alpha_schinner,p1_obtido,p1_schinner,p2_obtido,p2_schinner,xC_obtido,xC_schinner,r2_mistura,r2_geom_simples,r2_embaralhado_geom
+begins_q,Token inicia com <q>,5392,0.50513,0.50275,0.28484,0.28531,0.10467,0.10482,4.5,4.5,0.99653,0.9883,0.99671
+contains_cGh,Token contém <cΓh>,2179,0.58372,0.58879,0.12274,0.12189,0.03232,0.03196,17.0,17.4,0.98807,0.97011,0.97818
+contains_che,Token contém <che>,4959,0.90178,0.90501,0.16913,0.16838,0.03646,0.03489,25.3,25.7,0.99502,0.99346,0.99762
+contains_she,Token contém <she>,2592,0.74372,0.74403,0.1245,0.12395,0.02818,0.02811,24.4,24.6,0.9753,0.96513,0.98244
+ends_aiin,Token termina com <aiin>,3929,0.93187,0.93027,0.13067,0.12892,0.0193,0.02001,37.6,37.8,0.97651,0.9753,0.99382

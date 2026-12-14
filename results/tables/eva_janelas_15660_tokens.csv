@@ -1,0 +1,4 @@
+janela,primeiro_locus,ultimo_locus,walk_length,alpha_mediana_2k,alpha_p025_2k,alpha_p975_2k
+eva_inicio,<f1r.P1.1;A>,<f76r.R.26;A>,373761,0.7469,0.6097,0.9034
+eva_meio,<f66v.P.11;A>,<f101v2.P.3;A>,382666,0.7679,0.6007,0.8946
+eva_fim,<f85v2.N1.1;A>,<f116v.P.3;A>,402661,0.7733,0.6228,0.8796

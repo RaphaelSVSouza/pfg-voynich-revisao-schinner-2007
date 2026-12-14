@@ -1,0 +1,14 @@
+id: alice_gutenberg_11
+title: Alice's Adventures in Wonderland
+creator: Lewis Carroll
+language: English
+genre: ficção
+version: Project Gutenberg e-book 11; The Millennium Fulcrum Edition 3.0
+paper_reference: Schinner (2007), Tabela 1; edição original não identificada
+source_url: https://www.gutenberg.org/cache/epub/11/pg11.txt
+source_description_url: https://www.gutenberg.org/ebooks/11
+retrieved_at: "2026-10-05"
+local_path: data/external/controls/pg11.txt
+format: texto UTF-8
+license: domínio público nos EUA, segundo o provedor; verificar condições locais
+verification: Título, autoria, marcadores Gutenberg e capítulos I–XII conferidos; cerca de 26,5 mil palavras entre os marcadores.

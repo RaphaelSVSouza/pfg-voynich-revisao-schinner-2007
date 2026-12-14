@@ -1,0 +1,15 @@
+corpus,descricao,incluir_espacos,walk_length,N_tabelas,alpha_mediana,alpha_p025,alpha_p975,largura_faixa_95,delta_vs_sem_espaco
+eva,EVA histórica,False,954431,60,0.8042,0.7137,0.8976,0.1839,0.0
+eva,EVA histórica,True,1147091,60,0.8133,0.6854,0.8809,0.1955,0.0091
+v101_eva,v101 (STA → EVA),False,969841,60,0.8013,0.7145,0.899,0.1845,0.0
+v101_eva,v101 (STA → EVA),True,1172771,60,0.8044,0.7022,0.8823,0.1801,0.0031
+vulgate,Vulgata,False,674491,60,0.6532,0.5354,0.7829,0.2475,0.0
+vulgate,Vulgata,True,801761,60,0.6561,0.5459,0.7494,0.2034,0.0029
+luther,Lutero,False,783131,60,0.6446,0.5354,0.7379,0.2025,0.0
+luther,Lutero,True,957366,60,0.6597,0.5541,0.7362,0.1821,0.0151
+alice,Alice,False,536671,60,0.5983,0.4811,0.7178,0.2367,0.0
+alice,Alice,True,668211,60,0.6288,0.5151,0.7153,0.2002,0.0305
+chinese,Chinês (pinyin),False,619956,60,0.6531,0.5254,0.7346,0.2092,0.0
+chinese,Chinês (pinyin),True,787101,60,0.6682,0.5639,0.7568,0.1929,0.0151
+idra_rabba,Idra Rabba (aramaico),False,342166,60,0.6104,0.4281,0.725,0.2969,0.0
+idra_rabba,Idra Rabba (aramaico),True,420461,60,0.6114,0.4453,0.7171,0.2718,0.001

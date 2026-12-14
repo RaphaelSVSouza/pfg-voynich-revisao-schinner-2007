@@ -1,0 +1,73 @@
+corpus,descricao,variante,descricao_variante,unidades_permutadas,walk_length,metodo,l_min,l_max,N_tabelas,alpha_mediana,alpha_p025,alpha_p975,largura_faixa_95,delta_vs_original
+eva,EVA histórica,original,Ordem original,227,954431,F(l),2000,95443,60,0.8042,0.7137,0.8976,0.1839,0.0
+eva,EVA histórica,original,Ordem original,227,954431,F(l),5000,95443,60,0.7957,0.681,0.8954,0.2144,0.0
+eva,EVA histórica,original,Ordem original,227,954431,F(l),10000,95443,60,0.7864,0.6411,0.8892,0.2481,0.0
+eva,EVA histórica,macro_embaralhado,Folios embaralhados,227,954431,F(l),2000,95443,60,0.6002,0.4852,0.694,0.2088,-0.204
+eva,EVA histórica,macro_embaralhado,Folios embaralhados,227,954431,F(l),5000,95443,60,0.5533,0.4034,0.6827,0.2794,-0.2423
+eva,EVA histórica,macro_embaralhado,Folios embaralhados,227,954431,F(l),10000,95443,60,0.5257,0.3299,0.6907,0.3608,-0.2606
+eva,EVA histórica,linhas_embaralhadas,Linhas embaralhadas,5327,954431,F(l),2000,95443,60,0.4797,0.3851,0.5606,0.1755,-0.3245
+eva,EVA histórica,linhas_embaralhadas,Linhas embaralhadas,5327,954431,F(l),5000,95443,60,0.4771,0.3559,0.577,0.2211,-0.3186
+eva,EVA histórica,linhas_embaralhadas,Linhas embaralhadas,5327,954431,F(l),10000,95443,60,0.4726,0.3305,0.6039,0.2734,-0.3138
+eva,EVA histórica,tokens_embaralhados,Tokens embaralhados,38533,954431,F(l),2000,95443,60,0.4935,0.4015,0.5988,0.1973,-0.3107
+eva,EVA histórica,tokens_embaralhados,Tokens embaralhados,38533,954431,F(l),5000,95443,60,0.4975,0.3871,0.6217,0.2346,-0.2981
+eva,EVA histórica,tokens_embaralhados,Tokens embaralhados,38533,954431,F(l),10000,95443,60,0.5135,0.3862,0.6324,0.2462,-0.2728
+vulgate,Vulgata,original,Ordem original,50,674491,F(l),2000,67449,60,0.6532,0.5354,0.7829,0.2475,0.0
+vulgate,Vulgata,original,Ordem original,50,674491,F(l),5000,67449,60,0.6478,0.4736,0.7914,0.3178,0.0
+vulgate,Vulgata,original,Ordem original,50,674491,F(l),10000,67449,60,0.6508,0.3857,0.8091,0.4234,0.0
+vulgate,Vulgata,macro_embaralhado,Capitulos embaralhados,50,674491,F(l),2000,67449,60,0.5902,0.5104,0.677,0.1666,-0.0631
+vulgate,Vulgata,macro_embaralhado,Capitulos embaralhados,50,674491,F(l),5000,67449,60,0.5596,0.4591,0.6756,0.2165,-0.0882
+vulgate,Vulgata,macro_embaralhado,Capitulos embaralhados,50,674491,F(l),10000,67449,60,0.5343,0.3921,0.6707,0.2786,-0.1165
+vulgate,Vulgata,linhas_embaralhadas,Linhas embaralhadas,1530,674491,F(l),2000,67449,60,0.4819,0.3871,0.5739,0.1868,-0.1714
+vulgate,Vulgata,linhas_embaralhadas,Linhas embaralhadas,1530,674491,F(l),5000,67449,60,0.4852,0.3573,0.5898,0.2325,-0.1627
+vulgate,Vulgata,linhas_embaralhadas,Linhas embaralhadas,1530,674491,F(l),10000,67449,60,0.4774,0.3106,0.5936,0.283,-0.1734
+vulgate,Vulgata,tokens_embaralhados,Tokens embaralhados,25455,674491,F(l),2000,67449,60,0.4842,0.3924,0.562,0.1696,-0.1691
+vulgate,Vulgata,tokens_embaralhados,Tokens embaralhados,25455,674491,F(l),5000,67449,60,0.4804,0.3465,0.5963,0.2498,-0.1674
+vulgate,Vulgata,tokens_embaralhados,Tokens embaralhados,25455,674491,F(l),10000,67449,60,0.4715,0.2637,0.6471,0.3834,-0.1793
+luther,Lutero,original,Ordem original,53,783131,F(l),2000,78313,60,0.6446,0.5354,0.7379,0.2025,0.0
+luther,Lutero,original,Ordem original,53,783131,F(l),5000,78313,60,0.6224,0.4956,0.7523,0.2567,0.0
+luther,Lutero,original,Ordem original,53,783131,F(l),10000,78313,60,0.6181,0.4371,0.7703,0.3332,0.0
+luther,Lutero,macro_embaralhado,Capitulos embaralhados,53,783131,F(l),2000,78313,60,0.5915,0.4881,0.7153,0.2272,-0.0532
+luther,Lutero,macro_embaralhado,Capitulos embaralhados,53,783131,F(l),5000,78313,60,0.5684,0.4333,0.6959,0.2625,-0.054
+luther,Lutero,macro_embaralhado,Capitulos embaralhados,53,783131,F(l),10000,78313,60,0.5555,0.3678,0.6741,0.3063,-0.0626
+luther,Lutero,linhas_embaralhadas,Linhas embaralhadas,1582,783131,F(l),2000,78313,60,0.4648,0.3779,0.5641,0.1862,-0.1798
+luther,Lutero,linhas_embaralhadas,Linhas embaralhadas,1582,783131,F(l),5000,78313,60,0.4515,0.3168,0.58,0.2631,-0.1708
+luther,Lutero,linhas_embaralhadas,Linhas embaralhadas,1582,783131,F(l),10000,78313,60,0.4455,0.2379,0.5885,0.3505,-0.1726
+luther,Lutero,tokens_embaralhados,Tokens embaralhados,34848,783131,F(l),2000,78313,60,0.4681,0.3709,0.5704,0.1995,-0.1766
+luther,Lutero,tokens_embaralhados,Tokens embaralhados,34848,783131,F(l),5000,78313,60,0.456,0.319,0.578,0.259,-0.1663
+luther,Lutero,tokens_embaralhados,Tokens embaralhados,34848,783131,F(l),10000,78313,60,0.4263,0.2702,0.5787,0.3084,-0.1918
+alice,Alice,original,Ordem original,53,536671,F(l),2000,53667,60,0.5983,0.4811,0.7178,0.2367,0.0
+alice,Alice,original,Ordem original,53,536671,F(l),5000,53667,60,0.5982,0.4413,0.7361,0.2948,0.0
+alice,Alice,original,Ordem original,53,536671,F(l),10000,53667,60,0.5947,0.4096,0.7472,0.3376,0.0
+alice,Alice,macro_embaralhado,Blocos 500tok embaralhados,53,536671,F(l),2000,53667,60,0.5144,0.3829,0.6075,0.2246,-0.0839
+alice,Alice,macro_embaralhado,Blocos 500tok embaralhados,53,536671,F(l),5000,53667,60,0.4708,0.3131,0.589,0.2759,-0.1274
+alice,Alice,macro_embaralhado,Blocos 500tok embaralhados,53,536671,F(l),10000,53667,60,0.4491,0.2433,0.5686,0.3253,-0.1456
+alice,Alice,linhas_embaralhadas,Linhas embaralhadas,2443,536671,F(l),2000,53667,60,0.474,0.3019,0.5405,0.2386,-0.1243
+alice,Alice,linhas_embaralhadas,Linhas embaralhadas,2443,536671,F(l),5000,53667,60,0.4719,0.2392,0.5522,0.313,-0.1263
+alice,Alice,linhas_embaralhadas,Linhas embaralhadas,2443,536671,F(l),10000,53667,60,0.481,0.1899,0.5952,0.4053,-0.1136
+alice,Alice,tokens_embaralhados,Tokens embaralhados,26309,536671,F(l),2000,53667,60,0.4748,0.3544,0.5809,0.2265,-0.1235
+alice,Alice,tokens_embaralhados,Tokens embaralhados,26309,536671,F(l),5000,53667,60,0.4641,0.2905,0.591,0.3006,-0.1341
+alice,Alice,tokens_embaralhados,Tokens embaralhados,26309,536671,F(l),10000,53667,60,0.4511,0.2007,0.5961,0.3954,-0.1436
+chinese,Chinês (pinyin),original,Ordem original,50,619956,F(l),2000,61995,60,0.6531,0.5254,0.7346,0.2092,0.0
+chinese,Chinês (pinyin),original,Ordem original,50,619956,F(l),5000,61995,60,0.6337,0.4544,0.7336,0.2792,0.0
+chinese,Chinês (pinyin),original,Ordem original,50,619956,F(l),10000,61995,60,0.6262,0.3975,0.7485,0.351,0.0
+chinese,Chinês (pinyin),macro_embaralhado,Capitulos embaralhados,50,619956,F(l),2000,61995,60,0.572,0.4467,0.6511,0.2043,-0.0812
+chinese,Chinês (pinyin),macro_embaralhado,Capitulos embaralhados,50,619956,F(l),5000,61995,60,0.5226,0.3315,0.6384,0.3069,-0.1111
+chinese,Chinês (pinyin),macro_embaralhado,Capitulos embaralhados,50,619956,F(l),10000,61995,60,0.4979,0.2112,0.6428,0.4317,-0.1283
+chinese,Chinês (pinyin),linhas_embaralhadas,Linhas embaralhadas,1532,619956,F(l),2000,61995,60,0.4671,0.3656,0.5719,0.2064,-0.186
+chinese,Chinês (pinyin),linhas_embaralhadas,Linhas embaralhadas,1532,619956,F(l),5000,61995,60,0.464,0.3283,0.5825,0.2542,-0.1697
+chinese,Chinês (pinyin),linhas_embaralhadas,Linhas embaralhadas,1532,619956,F(l),10000,61995,60,0.4482,0.2718,0.6061,0.3342,-0.178
+chinese,Chinês (pinyin),tokens_embaralhados,Tokens embaralhados,33430,619956,F(l),2000,61995,60,0.4568,0.367,0.5426,0.1756,-0.1963
+chinese,Chinês (pinyin),tokens_embaralhados,Tokens embaralhados,33430,619956,F(l),5000,61995,60,0.4374,0.3402,0.5498,0.2096,-0.1963
+chinese,Chinês (pinyin),tokens_embaralhados,Tokens embaralhados,33430,619956,F(l),10000,61995,60,0.4115,0.2848,0.5447,0.2598,-0.2147
+idra_rabba,Idra Rabba (aramaico),original,Ordem original,32,342166,F(l),2000,34216,60,0.6104,0.4281,0.725,0.2969,0.0
+idra_rabba,Idra Rabba (aramaico),original,Ordem original,32,342166,F(l),5000,34216,60,0.5998,0.3667,0.7431,0.3764,0.0
+idra_rabba,Idra Rabba (aramaico),original,Ordem original,32,342166,F(l),10000,34216,60,0.5818,0.3037,0.764,0.4603,0.0
+idra_rabba,Idra Rabba (aramaico),macro_embaralhado,Blocos 500tok embaralhados,32,342166,F(l),2000,34216,60,0.5436,0.4142,0.6665,0.2523,-0.0668
+idra_rabba,Idra Rabba (aramaico),macro_embaralhado,Blocos 500tok embaralhados,32,342166,F(l),5000,34216,60,0.5138,0.3652,0.6708,0.3056,-0.0861
+idra_rabba,Idra Rabba (aramaico),macro_embaralhado,Blocos 500tok embaralhados,32,342166,F(l),10000,34216,60,0.5069,0.3234,0.6677,0.3443,-0.0748
+idra_rabba,Idra Rabba (aramaico),linhas_embaralhadas,Linhas embaralhadas,378,342166,F(l),2000,34216,60,0.4795,0.3711,0.5882,0.2171,-0.131
+idra_rabba,Idra Rabba (aramaico),linhas_embaralhadas,Linhas embaralhadas,378,342166,F(l),5000,34216,60,0.4524,0.3068,0.5907,0.2839,-0.1474
+idra_rabba,Idra Rabba (aramaico),linhas_embaralhadas,Linhas embaralhadas,378,342166,F(l),10000,34216,60,0.434,0.1863,0.5796,0.3933,-0.1478
+idra_rabba,Idra Rabba (aramaico),tokens_embaralhados,Tokens embaralhados,15660,342166,F(l),2000,34216,60,0.5095,0.3446,0.6133,0.2687,-0.1009
+idra_rabba,Idra Rabba (aramaico),tokens_embaralhados,Tokens embaralhados,15660,342166,F(l),5000,34216,60,0.5064,0.3012,0.6421,0.3409,-0.0934
+idra_rabba,Idra Rabba (aramaico),tokens_embaralhados,Tokens embaralhados,15660,342166,F(l),10000,34216,60,0.5111,0.282,0.6609,0.3789,-0.0707

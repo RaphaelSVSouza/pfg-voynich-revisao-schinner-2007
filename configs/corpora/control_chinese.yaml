@@ -1,0 +1,18 @@
+id: chinese_union_traditional
+title: Chinese Union Version, escrita tradicional com nova pontuação
+creator: equipe da Chinese Union Version
+language: Mandarin Chinese
+genre: texto bíblico
+version: eBible cmn-cu89t; texto em caracteres chineses
+paper_reference: Schinner (2007), Tabela 1; edição original não identificada
+source_url: https://ebible.org/Scriptures/cmn-cu89t_readaloud.zip
+source_description_url: https://ebible.org/details.php?id=cmn-cu89t
+retrieved_at: "2026-10-05"
+local_path: data/external/controls/cmn-cu89t_readaloud.zip
+format: ZIP com texto UTF-8 por capítulo
+snapshot:
+  local_path: data/external/controls/cmn-cu89t_readaloud.json
+  source_format: bible_json
+  transformation: scripts/preparar_fontes.py (ZIP do eBible -> JSON de capítulos); todos os membros .txt em UTF-8, nomes e cabeçalhos preservados
+license: domínio público segundo o provedor
+verification: 50 capítulos de Gênesis e primeiro verso em caracteres tradicionais conferidos; romanização ainda não feita.

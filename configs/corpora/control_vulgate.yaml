@@ -1,0 +1,18 @@
+id: vulgate_clementine_1598
+title: Vulgata Clementina de 1598
+creator: Jerônimo; edição Clementina
+language: Latin
+genre: texto bíblico
+version: Clementine Vulgate 1598; pacote digital eBible readaloud
+paper_reference: Schinner (2007), Tabela 1; edição original não identificada
+source_url: https://ebible.org/Scriptures/latVUC_readaloud.zip
+source_description_url: https://ebible.org/details.php?id=latVUC
+retrieved_at: "2026-10-05"
+local_path: data/external/controls/latVUC_readaloud.zip
+format: ZIP com texto UTF-8 por capítulo
+snapshot:
+  local_path: data/external/controls/latVUC_readaloud.json
+  source_format: bible_json
+  transformation: scripts/preparar_fontes.py (ZIP do eBible -> JSON de capítulos); todos os membros .txt em UTF-8, nomes e cabeçalhos preservados
+license: domínio público segundo o provedor
+verification: 50 capítulos de Gênesis; primeiro verso latino conferido; pacote sem glosas no capítulo inspecionado.

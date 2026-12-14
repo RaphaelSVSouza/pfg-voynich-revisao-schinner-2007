@@ -1,0 +1,18 @@
+id: luther_1912
+title: Lutherbibel 1912
+creator: Martinho Lutero; revisão de 1912
+language: German
+genre: texto bíblico
+version: Lutherbibel 1912; pacote digital eBible readaloud
+paper_reference: Schinner (2007), Tabela 1; edição original não identificada
+source_url: https://ebible.org/Scriptures/deu1912_readaloud.zip
+source_description_url: https://ebible.org/details.php?id=deu1912
+retrieved_at: "2026-10-05"
+local_path: data/external/controls/deu1912_readaloud.zip
+format: ZIP com texto UTF-8 por capítulo
+snapshot:
+  local_path: data/external/controls/deu1912_readaloud.json
+  source_format: bible_json
+  transformation: scripts/preparar_fontes.py (ZIP do eBible -> JSON de capítulos); todos os membros .txt em UTF-8, nomes e cabeçalhos preservados
+license: domínio público segundo o provedor
+verification: 50 capítulos de Gênesis e primeiro verso alemão conferidos.

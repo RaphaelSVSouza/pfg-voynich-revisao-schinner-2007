@@ -1,0 +1,13 @@
+id: idra_rabba_zohar_pritzker
+title: "Idra Rabba (The Great Assembly) — Zohar: Pritzker Edition"
+creator: "Zohar (Aramaic text edited by Daniel Matt, Pritzker Edition)"
+language: Aramaic
+genre: texto místico / cabalístico em aramaico (378 parágrafos)
+version: "Aramaic Texts for The Zohar: Pritzker Edition (Zohar Education Project, 2014–2018)"
+paper_reference: "Extensão comparativa do PFG (não consta em Schinner 2007); estrutura em parágrafos curtos análoga à seção Recipes do VMS"
+source_url: https://www.sup.org/zohar/
+retrieved_at: "2026-12-10"
+local_path: data/external/controls/idra_rabba.txt
+format: texto UTF-8 (aramaico, alfabeto de 27 símbolos = 22 letras + 5 formas finais sofit)
+license: "©2014–2018 Zohar Education Project, Inc. Reprodução e distribuição permitidas apenas para uso educacional (sem uso comercial)."
+verification: "378 parágrafos entre 'אדרא רבא' e o aviso de direitos autorais; marcadores editoriais [p. ...] / [fólio] e citações bíblicas (...) removidos pelo parser; exatamente 27 símbolos aramaicos (U+05D0–U+05EA)."

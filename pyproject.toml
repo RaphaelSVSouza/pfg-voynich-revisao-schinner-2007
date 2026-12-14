@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pfg"
+version = "0.2.0"
+description = "Replicação modular e validação dos experimentos de Schinner (2007) sobre o manuscrito Voynich"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{ name = "Raphael Salles Vitor de Souza" }]
+dependencies = [
+    "jieba==0.42.1",
+    "matplotlib>=3.9,<4",
+    "numpy>=2,<3",
+    "opencc-python-reimplemented==0.1.7",
+    "pandas>=2.2,<4",
+    "pypinyin>=0.53,<1",
+    "pyyaml>=6,<7",
+    "scipy>=1.14,<2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+    "pytest-cov>=6,<8",
+]
+notebooks = [
+    "ipykernel>=6,<8",
+    "jupyterlab>=4,<5",
+    "nbclient>=0.10,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pfg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--import-mode=importlib", "-ra"]
+markers = ["dados: teste que lê as fontes textuais reais em data/external/"]
+
+[tool.coverage.run]
+source = ["pfg"]
+branch = true

@@ -1,0 +1,43 @@
+corpus,descricao,estimador,descricao_estimador,N_tabelas,referencia,alpha_mediana,alpha_p025,alpha_p975,largura_faixa_95,percentil_ref,na_faixa_95,razao_largura_vs_ols2k
+eva,EVA histórica,ols_2k,"OLS [2k, N/10]",60,0.846,0.8042,0.7137,0.8976,0.1839,75.0,True,1.0
+eva,EVA histórica,ols_5k,"OLS [5k, N/10]",60,0.846,0.7957,0.681,0.8954,0.2144,75.0,True,1.166
+eva,EVA histórica,wls_2k,"WLS 1/l [2k, N/10]",60,0.846,0.8131,0.7366,0.9002,0.1637,71.7,True,0.89
+eva,EVA histórica,two_regime,"Dois regimes [10, N/10]",60,0.846,0.9319,0.852,1.0037,0.1517,1.7,False,0.825
+eva,EVA histórica,dfa1_2k,"DFA-1 [2k, N/10]",60,0.846,0.8233,0.7362,0.8804,0.1442,70.0,True,0.784
+eva,EVA histórica,dfa1_100,"DFA-1 [100, N/10]",60,0.846,0.6866,0.6373,0.7248,0.0875,100.0,False,0.476
+v101_native,v101 nativa,ols_2k,"OLS [2k, N/10]",60,0.846,0.7817,0.6871,0.8607,0.1737,90.0,True,1.0
+v101_native,v101 nativa,ols_5k,"OLS [5k, N/10]",60,0.846,0.77,0.6626,0.8586,0.1959,93.3,True,1.128
+v101_native,v101 nativa,wls_2k,"WLS 1/l [2k, N/10]",60,0.846,0.7901,0.7156,0.8712,0.1556,88.3,True,0.896
+v101_native,v101 nativa,two_regime,"Dois regimes [10, N/10]",60,0.846,0.8986,0.7998,0.9657,0.1659,21.7,True,0.955
+v101_native,v101 nativa,dfa1_2k,"DFA-1 [2k, N/10]",60,0.846,0.7997,0.6945,0.8823,0.1878,75.0,True,1.081
+v101_native,v101 nativa,dfa1_100,"DFA-1 [100, N/10]",60,0.846,0.6813,0.6199,0.721,0.1011,100.0,False,0.582
+vulgate,Vulgata,ols_2k,"OLS [2k, N/10]",60,0.5,0.6532,0.5354,0.7829,0.2475,0.0,False,1.0
+vulgate,Vulgata,ols_5k,"OLS [5k, N/10]",60,0.5,0.6478,0.4736,0.7914,0.3178,6.7,True,1.284
+vulgate,Vulgata,wls_2k,"WLS 1/l [2k, N/10]",60,0.5,0.673,0.5821,0.7718,0.1897,0.0,False,0.766
+vulgate,Vulgata,two_regime,"Dois regimes [10, N/10]",60,0.5,0.9332,0.4273,1.05,0.6227,10.0,True,2.516
+vulgate,Vulgata,dfa1_2k,"DFA-1 [2k, N/10]",60,0.5,0.6481,0.5776,0.7336,0.156,0.0,False,0.63
+vulgate,Vulgata,dfa1_100,"DFA-1 [100, N/10]",60,0.5,0.5608,0.5278,0.5986,0.0708,0.0,False,0.286
+luther,Lutero,ols_2k,"OLS [2k, N/10]",60,0.5,0.6446,0.5354,0.7379,0.2025,0.0,False,1.0
+luther,Lutero,ols_5k,"OLS [5k, N/10]",60,0.5,0.6224,0.4956,0.7523,0.2567,3.3,True,1.268
+luther,Lutero,wls_2k,"WLS 1/l [2k, N/10]",60,0.5,0.6587,0.5759,0.7305,0.1545,0.0,False,0.763
+luther,Lutero,two_regime,"Dois regimes [10, N/10]",60,0.5,0.9078,0.5985,1.05,0.4515,3.3,False,2.23
+luther,Lutero,dfa1_2k,"DFA-1 [2k, N/10]",60,0.5,0.65,0.5843,0.7436,0.1594,0.0,False,0.787
+luther,Lutero,dfa1_100,"DFA-1 [100, N/10]",60,0.5,0.5713,0.5371,0.6092,0.0721,0.0,False,0.356
+alice,Alice,ols_2k,"OLS [2k, N/10]",60,0.5,0.5983,0.4811,0.7178,0.2367,3.3,True,1.0
+alice,Alice,ols_5k,"OLS [5k, N/10]",60,0.5,0.5982,0.4413,0.7361,0.2948,10.0,True,1.245
+alice,Alice,wls_2k,"WLS 1/l [2k, N/10]",60,0.5,0.608,0.5115,0.6992,0.1876,3.3,False,0.793
+alice,Alice,two_regime,"Dois regimes [10, N/10]",60,0.5,0.9929,0.4169,1.05,0.6331,16.7,True,2.675
+alice,Alice,dfa1_2k,"DFA-1 [2k, N/10]",60,0.5,0.5891,0.5256,0.6336,0.1081,0.0,False,0.457
+alice,Alice,dfa1_100,"DFA-1 [100, N/10]",60,0.5,0.5307,0.5085,0.5573,0.0487,1.7,False,0.206
+chinese,Chinês (pinyin),ols_2k,"OLS [2k, N/10]",60,0.5,0.6531,0.5254,0.7346,0.2092,1.7,False,1.0
+chinese,Chinês (pinyin),ols_5k,"OLS [5k, N/10]",60,0.5,0.6337,0.4544,0.7336,0.2792,5.0,True,1.335
+chinese,Chinês (pinyin),wls_2k,"WLS 1/l [2k, N/10]",60,0.5,0.6656,0.5889,0.7287,0.1398,0.0,False,0.668
+chinese,Chinês (pinyin),two_regime,"Dois regimes [10, N/10]",60,0.5,0.9325,0.7465,1.05,0.3035,1.7,False,1.451
+chinese,Chinês (pinyin),dfa1_2k,"DFA-1 [2k, N/10]",60,0.5,0.6591,0.5954,0.7663,0.1709,0.0,False,0.817
+chinese,Chinês (pinyin),dfa1_100,"DFA-1 [100, N/10]",60,0.5,0.5821,0.5405,0.6279,0.0874,0.0,False,0.418
+idra_rabba,Idra Rabba (aramaico),ols_2k,"OLS [2k, N/10]",60,0.5,0.6104,0.4281,0.725,0.2969,10.0,True,1.0
+idra_rabba,Idra Rabba (aramaico),ols_5k,"OLS [5k, N/10]",60,0.5,0.5998,0.3667,0.7431,0.3764,18.3,True,1.268
+idra_rabba,Idra Rabba (aramaico),wls_2k,"WLS 1/l [2k, N/10]",60,0.5,0.6112,0.4537,0.7209,0.2672,5.0,True,0.9
+idra_rabba,Idra Rabba (aramaico),two_regime,"Dois regimes [10, N/10]",60,0.5,0.7809,0.6397,1.0431,0.4034,0.0,False,1.359
+idra_rabba,Idra Rabba (aramaico),dfa1_2k,"DFA-1 [2k, N/10]",60,0.5,0.6471,0.5346,0.7221,0.1875,0.0,False,0.632
+idra_rabba,Idra Rabba (aramaico),dfa1_100,"DFA-1 [100, N/10]",60,0.5,0.5883,0.5417,0.6226,0.0809,0.0,False,0.273

@@ -1,0 +1,16 @@
+voynich,controle,delta_mediana,delta_p025,delta_p975,fracao_voynich_maior
+eva,vulgate,0.1076,-0.08,0.3185,0.836
+eva,luther,0.1138,-0.0708,0.3192,0.878
+eva,alice,0.1525,-0.0396,0.3733,0.9365
+eva,chinese,0.1053,-0.0821,0.3289,0.829
+eva,idra_rabba,0.1462,-0.0484,0.3652,0.9075
+v101_eva,vulgate,0.108,-0.0836,0.3269,0.8345
+v101_eva,luther,0.1152,-0.0754,0.3264,0.863
+v101_eva,alice,0.1542,-0.0381,0.379,0.936
+v101_eva,chinese,0.1058,-0.084,0.3371,0.8295
+v101_eva,idra_rabba,0.1487,-0.0531,0.3729,0.91
+v101_native,vulgate,0.0722,-0.1432,0.2971,0.7345
+v101_native,luther,0.0783,-0.1024,0.2784,0.7975
+v101_native,alice,0.1187,-0.0775,0.3341,0.868
+v101_native,chinese,0.0694,-0.1287,0.2807,0.7495
+v101_native,idra_rabba,0.1109,-0.0994,0.3283,0.85

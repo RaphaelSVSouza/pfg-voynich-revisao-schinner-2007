@@ -1,0 +1,148 @@
+# Receitas declarativas de preparação dos corpora para Schinner (2007).
+#
+# Perfis disponíveis:
+# - literal: leitura literal da descrição textual da Tabela 1 (EVA com descarte
+#   integral de tokens incertos/estendidos, Vulgata com 5% do início, chinês
+#   em pinyin separado por sílaba e v101 convertida via STA -> EVA básica).
+# - calibrated: hipóteses explícitas de pré-processamento que aproximam melhor
+#   o comprimento da caminhada da Tabela 2 (EVA preservando letras legíveis) e
+#   as contagens da Tabela 1 (Vulgata com Gênesis inteiro; chinês com palavras
+#   de até 2 caracteres Han via Jieba, mantendo os mesmos bits sem espaços).
+#
+# Para a v101 (GC2a-n.txt), ambos os modos permanecem explícitos em qualquer
+# receita: v101_eva (conversão STA -> EVA básica) e v101_native (169 símbolos
+# atômicos nativos, sem passar por STA/EVA).
+
+literal:
+  eva:
+    catalog: configs/corpora/voynich_schinner_16e6.yaml
+    source_format: eva
+    profile: schinner
+    uncertainty: drop_token
+    alternatives: first
+
+  vulgate:
+    catalog: configs/corpora/control_vulgate.yaml
+    source_format: bible_json
+    profile: schinner
+    fraction: 0.05
+    punctuation: delete
+    numbers: drop
+    fold_accents: true
+
+  luther:
+    catalog: configs/corpora/control_luther.yaml
+    source_format: bible_json
+    profile: schinner
+    fraction: 0.05
+    punctuation: delete
+    numbers: drop
+
+  alice:
+    catalog: configs/corpora/control_alice.yaml
+    source_format: gutenberg
+    profile: schinner
+    punctuation: delete
+    numbers: drop
+    fold_accents: true
+
+  chinese:
+    catalog: configs/corpora/control_chinese.yaml
+    source_format: bible_json
+    book: GEN
+    profile: schinner
+    pinyin: true
+    pinyin_segmentation: syllable
+    punctuation: delete
+    numbers: drop
+
+  v101_eva:
+    catalog: configs/corpora/voynich_v101_gc2a.yaml
+    source_format: v101
+    transliteration: eva
+    profile: schinner
+    uncertainty: drop_token
+    alternatives: first
+
+  v101_native:
+    catalog: configs/corpora/voynich_v101_gc2a.yaml
+    source_format: v101
+    transliteration: native
+    profile: unicode
+    uncertainty: drop_token
+    alternatives: first
+
+  idra_rabba:
+    catalog: configs/corpora/control_idra_rabba.yaml
+    source_format: aramaic_zohar
+    profile: aramaic
+    punctuation: delete
+    numbers: drop
+
+calibrated:
+  eva:
+    catalog: configs/corpora/voynich_schinner_16e6.yaml
+    source_format: eva
+    profile: schinner
+    uncertainty: strip_characters
+    alternatives: first
+
+  vulgate:
+    catalog: configs/corpora/control_vulgate.yaml
+    source_format: bible_json
+    book: GEN
+    profile: schinner
+    fraction: 1.0
+    punctuation: delete
+    numbers: drop
+    fold_accents: true
+
+  luther:
+    catalog: configs/corpora/control_luther.yaml
+    source_format: bible_json
+    profile: schinner
+    fraction: 0.05
+    punctuation: delete
+    numbers: drop
+
+  alice:
+    catalog: configs/corpora/control_alice.yaml
+    source_format: gutenberg
+    profile: schinner
+    punctuation: delete
+    numbers: drop
+    fold_accents: true
+
+  chinese:
+    catalog: configs/corpora/control_chinese.yaml
+    source_format: bible_json
+    book: GEN
+    profile: schinner
+    pinyin: true
+    pinyin_segmentation: jieba_simplified
+    pinyin_max_word_length: 2
+    punctuation: delete
+    numbers: drop
+
+  v101_eva:
+    catalog: configs/corpora/voynich_v101_gc2a.yaml
+    source_format: v101
+    transliteration: eva
+    profile: schinner
+    uncertainty: drop_token
+    alternatives: first
+
+  v101_native:
+    catalog: configs/corpora/voynich_v101_gc2a.yaml
+    source_format: v101
+    transliteration: native
+    profile: unicode
+    uncertainty: drop_token
+    alternatives: first
+
+  idra_rabba:
+    catalog: configs/corpora/control_idra_rabba.yaml
+    source_format: aramaic_zohar
+    profile: aramaic
+    punctuation: delete
+    numbers: drop

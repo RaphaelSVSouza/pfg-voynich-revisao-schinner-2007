@@ -1,0 +1,17 @@
+corpus,descricao,intervalo_bits,referencia,tipo_referencia,alpha_mediana,alpha_p025,alpha_p975,largura_faixa_95,percentil_ref,na_faixa_95,no_ic95_mediana
+eva,EVA histórica,2000–95443,0.846,Tabela 2 (EVA),0.804,0.663,0.897,0.233,75.0,True,False
+eva,EVA histórica,5000–95443,0.846,Tabela 2 (EVA),0.794,0.612,0.895,0.283,76.8,True,False
+vulgate,Vulgata,2000–67449,0.5,"Qualitativa (α ≈ 0,5)",0.655,0.512,0.767,0.254,1.6,False,False
+vulgate,Vulgata,5000–67449,0.5,"Qualitativa (α ≈ 0,5)",0.641,0.452,0.78,0.328,6.7,True,False
+luther,Lutero,2000–78313,0.5,"Qualitativa (α ≈ 0,5)",0.637,0.524,0.736,0.212,0.8,False,False
+luther,Lutero,5000–78313,0.5,"Qualitativa (α ≈ 0,5)",0.621,0.481,0.745,0.264,4.9,True,False
+alice,Alice,2000–53667,0.5,"Qualitativa (α ≈ 0,5)",0.615,0.492,0.722,0.231,3.4,True,False
+alice,Alice,5000–53667,0.5,"Qualitativa (α ≈ 0,5)",0.616,0.458,0.747,0.289,7.3,True,False
+chinese,Chinês (pinyin),2000–61995,0.5,"Qualitativa (α ≈ 0,5)",0.657,0.53,0.756,0.226,0.7,False,False
+chinese,Chinês (pinyin),5000–61995,0.5,"Qualitativa (α ≈ 0,5)",0.639,0.476,0.764,0.288,4.7,True,False
+idra_rabba,Idra Rabba (aramaico),2000–34216,0.5,"Qualitativa (α ≈ 0,5)",0.606,0.467,0.729,0.262,8.3,True,False
+idra_rabba,Idra Rabba (aramaico),5000–34216,0.5,"Qualitativa (α ≈ 0,5)",0.597,0.409,0.742,0.333,17.2,True,False
+v101_eva,v101 (STA → EVA),2000–96984,0.846,Comparação vs. EVA,0.807,0.663,0.897,0.233,74.4,True,False
+v101_eva,v101 (STA → EVA),5000–96984,0.846,Comparação vs. EVA,0.798,0.614,0.896,0.281,76.3,True,False
+v101_native,v101 nativa,2000–79316,0.846,Comparação vs. EVA,0.78,0.639,0.878,0.239,88.4,True,False
+v101_native,v101 nativa,5000–79316,0.846,Comparação vs. EVA,0.766,0.59,0.873,0.283,90.8,True,False

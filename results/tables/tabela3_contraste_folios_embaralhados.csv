@@ -1,0 +1,6 @@
+condicao,descricao,xC_schinner,xC_original,xC_folios_embaralhados,delta_xC,alpha_original,alpha_folios,r2_original,r2_folios
+begins_q,Token inicia com <q>,4.5,4.55,5.15,0.6,0.5051,0.5301,0.99653,0.99658
+contains_cGh,Token contém <cΓh>,17.4,17.05,15.77,-1.28,0.5837,0.5626,0.98807,0.98928
+contains_che,Token contém <che>,25.7,25.32,24.21,-1.11,0.9018,0.8896,0.99502,0.99539
+contains_she,Token contém <she>,24.6,24.44,25.08,0.64,0.7437,0.7505,0.9753,0.97595
+ends_aiin,Token termina com <aiin>,37.8,37.57,36.66,-0.91,0.9319,0.9269,0.97651,0.9759
